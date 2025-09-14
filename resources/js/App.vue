@@ -1,0 +1,1 @@
+<script setup> import ActorForm from './components/ActorForm.vue'; import ActorTable from './components/ActorTable.vue'; </script> <template> <div class="container py-4"> <h1>Actors</h1> <ActorForm /> <hr class="my-4" /> <ActorTable /> </div> </template>
